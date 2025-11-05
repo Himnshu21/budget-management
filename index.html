@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Penny Path</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>💰 Penny Path</h1>
+    <button id="dark-mode-toggle">🌙 Toggle Dark Mode</button>
+  </header>
+
+  <main class="container">
+    <section class="summary">
+      <div class="card"><h3>Income</h3><p id="income">₹0</p></div>
+      <div class="card"><h3>Expenses</h3><p id="expenses">₹0</p></div>
+      <div class="card"><h3>Balance</h3><p id="balance">₹0</p></div>
+    </section>
+
+    <form id="transaction-form">
+      <input type="text" id="description" placeholder="Description" required />
+      <input type="number" id="amount" placeholder="Amount (₹)" required />
+      <select id="type">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <button type="submit">Add</button>
+    </form>
+
+    <section class="limit-section">
+      <h2>Set Monthly Spending Limit</h2>
+      <form id="limit-form">
+        <input type="number" id="limit-input" placeholder="Enter limit (₹)" required />
+        <button type="submit">Set Limit</button>
+      </form>
+      <p id="limit-display">Current Limit: ₹5000</p>
+    </section>
+
+    <section class="transactions">
+      <h2>Transaction History</h2>
+      <div id="transaction-list"></div>
+    </section>
+
+    <section class="split-section">
+      <h2>Split Expense</h2>
+      <form id="split-form">
+        <input type="text" id="split-description" placeholder="Expense Description" required />
+        <input type="number" id="split-amount" placeholder="Total Amount (₹)" required />
+        <input type="number" id="split-people" placeholder="Number of People" required />
+        <button type="submit">Calculate Split</button>
+      </form>
+      <div id="split-result"></div>
+    </section>
+
+
+    <section class="chart-section">
+      <h2>Income vs Expenses</h2>
+      <canvas id="budgetChart"></canvas>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

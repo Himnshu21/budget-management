@@ -1,0 +1,146 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f6f8;
+  color: #333;
+  transition: background 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+  background: #121212;
+  color: #eee;
+}
+
+header {
+  background: #2d6cdf;
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+  position: relative;
+}
+
+#dark-mode-toggle {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  padding: 0.5rem 1rem;
+  background: #fff;
+  color: #2d6cdf;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+body.dark-mode .container {
+  background: #1e1e1e;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  flex: 1;
+  background: #eaf0ff;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+body.dark-mode .card {
+  background: #2c2c2c;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input, select, button {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #2d6cdf;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.transactions {
+  margin-top: 2rem;
+}
+
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.transaction-item span.income {
+  color: green;
+}
+
+.transaction-item span.expense {
+  color: red;
+}
+
+.transaction-item small {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.transaction-item button {
+  margin-left: 1rem;
+  background: red;
+  color: white;
+  border: none;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.limit-section {
+  margin-top: 2rem;
+}
+
+#limit-display {
+  margin-top: 0.5rem;
+  font-weight: bold;
+}
+
+.split-section {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 2px solid #eee;
+}
+
+#split-result {
+  margin-top: 1rem;
+  background: #f0f8ff;
+  padding: 1rem;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.chart-section {
+  margin-top: 2rem;
+}
